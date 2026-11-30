@@ -1,4 +1,4 @@
-![Uploading Vandana Chourey Data Analytics Banner (1).png…]()
+
 
 # Hi, I'm Vandana Chourey! 
 
