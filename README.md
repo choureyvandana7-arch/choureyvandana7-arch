@@ -1,3 +1,4 @@
+<img width="2048" height="768" alt="Vandana Chourey Data Analytics Banner (1)" src="https://github.com/user-attachments/assets/14ace390-cf22-45d3-a0da-d6902e26e445" />
 Hi vandana chourey
 
 <!--
