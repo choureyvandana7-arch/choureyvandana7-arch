@@ -1,7 +1,7 @@
 <img width="2048" height="768" alt="Vandana Chourey Data Analytics Banner (1)" src="https://github.com/user-attachments/assets/4aa45650-ac96-4aed-8b0f-7be6a4994591" />
 
 
--- Hi, I'm Vandana Chourey
+** Hi, I'm Vandana Chourey
 
 -- Aspiring Data Analyst | Business Analyst
 
