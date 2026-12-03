@@ -5,7 +5,7 @@
 
 -- Aspiring Data Analyst | Business Analyst
 
-I'm passionate about transforming raw data into meaningful insights and helping businesses make data-driven decisions.
+I'm passionate about transforming raw data into meaningful insights and helping businesses make data-driven decisions........
 
 -- Technical Skills
 - Python
