@@ -3,14 +3,14 @@
 
 # Hi, I'm Vandana Chourey! 
 
- **Aspiring Data Analyst | Business Analyst**
+* Aspiring Data Analyst | Business Analyst
 
 Passionate about turning data into meaningful insights and using technology to solve real-world business problems.
 
- **Skills:** Python | SQL | Excel | Power BI | Git & GitHub
+* Skills:Python | SQL | Excel | Power BI | Git & GitHub
 
- **Currently Learning:** Advanced Python, Data Analysis, Data Visualization & Business Intelligence.
+* Currently Learning: Advanced Python, Data Analysis, Data Visualization & Business Intelligence.
 
- **My Goal:** To grow as a Data Analyst and Business Analyst by continuously learning, developing practical projects, and making data-driven decisions.
+* My Goal:To grow as a Data Analyst and Business Analyst by continuously learning, developing practical projects, and making data-driven decisions.
 
- *Turning Data into Insights, Ideas into Impact.*
+* Turning Data into Insights, Ideas into Impact
