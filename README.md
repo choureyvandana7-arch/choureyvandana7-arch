@@ -1,27 +1,16 @@
 <img width="2048" height="768" alt="Vandana Chourey Data Analytics Banner (1)" src="https://github.com/user-attachments/assets/4aa45650-ac96-4aed-8b0f-7be6a4994591" />
 
 
-Hi, I'm Vandana Chourey
+# Hi, I'm Vandana Chourey! 
 
--- Aspiring Data Analyst | Business Analyst
+ **Aspiring Data Analyst | Business Analyst**
 
-I'm passionate about transforming raw data into meaningful insights and helping businesses make data-driven decisions........
+Passionate about turning data into meaningful insights and using technology to solve real-world business problems.
 
--- Technical Skills
-- Python
-- SQL
-- Microsoft Excel
-- Power BI
-- Git & GitHub
-- Business Analytics
+ **Skills:** Python | SQL | Excel | Power BI | Git & GitHub
 
--- Currently Learning
-- Advanced Python
-- Data Analysis
-- Data Visualization
-- Business Intelligence
+ **Currently Learning:** Advanced Python, Data Analysis, Data Visualization & Business Intelligence.
 
--- My Goal
-To become a skilled Data Analyst and Business Analyst by continuously learning, building practical projects, and solving real-world problems.
+ **My Goal:** To grow as a Data Analyst and Business Analyst by continuously learning, developing practical projects, and making data-driven decisions.
 
-
+ *Turning Data into Insights, Ideas into Impact.*
