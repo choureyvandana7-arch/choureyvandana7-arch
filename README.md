@@ -6,7 +6,7 @@
 #  Aspiring Data Analyst | Business Analyst
 **Turning Data into Insights, Ideas into Impact.
 
----
+
 
 # About Me
 
@@ -43,9 +43,9 @@ My goal is to become a skilled Data Analyst and Business Analyst by continuously
 - Every problem is an opportunity to learn.
 - Data-driven decisions create better opportunities.
 
----
+
 
 #  My Motto
 
-**"Turning Data into Insights, Ideas into Impact."**
+"Turning Data into Insights, Ideas into Impact."
 
