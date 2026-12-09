@@ -47,7 +47,7 @@ My goal is to become a skilled Data Analyst and Business Analyst by continuously
 
 
 
-#  My Motto
+#  My goal 
 
 "Turning Data into Insights, Ideas into Impact."
 
